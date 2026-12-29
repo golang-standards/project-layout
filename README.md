@@ -211,9 +211,9 @@ Don't confuse the project level `/src` directory with the `/src` directory Go us
 
     [![PkgGoDev](https://pkg.go.dev/badge/github.com/golang-standards/project-layout)](https://pkg.go.dev/github.com/golang-standards/project-layout)
 
-* Release - It will show the latest release number for your project. Change the github link to point to your project.
+* Release - This badge shows the latest GitHub release of Terraform. Replace `hashicorp/terraform` in both URLs with the owner and name of a repository that has a published release.
 
-    [![Release](https://img.shields.io/github/release/golang-standards/project-layout.svg?style=flat-square)](https://github.com/golang-standards/project-layout/releases/latest)
+    [![Release](https://img.shields.io/github/v/release/hashicorp/terraform.svg?style=flat-square)](https://github.com/hashicorp/terraform/releases/latest)
 
 ## Notes
 
